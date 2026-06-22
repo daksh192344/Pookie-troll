@@ -1,0 +1,8 @@
+{
+  "name": "Pookie Troll Website",
+  "description": "A funny meme-style trolling website for cousins, featuring a 'Shemdi Detection System' and certified 'Laungi Cat' results.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
